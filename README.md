@@ -1,4 +1,5 @@
-# TrashNet – waste image classification
+# TrashNet - ECOSORT (a waste image classification)
+**Rabia,Sabahat,Suvarchala**
 
 A machine learning group project that classifies images of waste into six categories: **cardboard, glass, metal, paper, plastic and trash**. The goal is to help people sort their waste correctly, using a Streamlit app where you upload a photo and get a prediction.
 
